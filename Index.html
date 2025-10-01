@@ -29,7 +29,7 @@
 
     h1 {
       font-family: 'Great Vibes', cursive;
-      font-size: 4rem;
+      font-size: 5rem; /* Increased */
       color: #fff8dc;
       text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
       animation: popIn 1s ease forwards;
@@ -37,15 +37,15 @@
 
     h2 {
       font-family: 'Pacifico', cursive;
-      font-size: 2.5rem;
-      margin-bottom: 20px;
+      font-size: 3rem; /* Increased */
+      margin-bottom: 25px;
     }
 
     p {
-      max-width: 700px;
-      margin: 10px auto;
-      font-size: 20px; /* Slightly bigger for readability */
-      line-height: 1.6;
+      max-width: 900px;
+      margin: 15px auto;
+      font-size: 1.6rem; /* Bigger text */
+      line-height: 1.8;
     }
 
     /* Backgrounds */
@@ -59,37 +59,37 @@
     /* Cards for letters */
     .card {
       background: rgba(255, 255, 255, 0.15);
-      border-radius: 15px;
-      padding: 25px;
-      margin: 25px auto;
-      max-width: 95%; /* Stretching wider */
-      width: 95%; /* Closer to screen edges */
-      font-size: 1.3rem;
-      box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+      border-radius: 20px;
+      padding: 40px; /* More spacious */
+      margin: 35px auto;
+      max-width: 98%; /* Bigger width */
+      width: 98%;
+      font-size: 1.6rem; /* Larger text inside cards */
+      box-shadow: 0px 6px 20px rgba(0,0,0,0.3);
       transition: all 0.3s ease;
       cursor: pointer;
     }
     .card:hover {
       background: rgba(255, 255, 255, 0.25);
       transform: scale(1.05);
-      box-shadow: 0px 6px 20px rgba(255,255,255,0.5);
+      box-shadow: 0px 8px 25px rgba(255,255,255,0.6);
     }
 
     /* Special Excel letter */
     .special-letter {
       border: 2px solid gold;
-      box-shadow: 0px 0px 15px rgba(255,215,0,0.4);
+      box-shadow: 0px 0px 20px rgba(255,215,0,0.5);
       font-style: italic;
       transition: all 0.4s ease-in-out;
     }
     .special-letter:hover {
-      box-shadow: 0px 0px 25px rgba(255,215,0,0.8);
-      transform: scale(1.02);
+      box-shadow: 0px 0px 30px rgba(255,215,0,0.9);
+      transform: scale(1.03);
     }
 
     /* Lists */
-    ul { list-style: none; padding: 0; font-size: 20px; }
-    ul li { margin: 10px 0; }
+    ul { list-style: none; padding: 0; font-size: 1.6rem; }
+    ul li { margin: 15px 0; }
 
     /* Animations */
     @keyframes fadeInUp {
@@ -105,11 +105,11 @@
     .balloon {
       position: absolute;
       bottom: -150px;
-      width: 60px;
-      height: 80px;
+      width: 70px; /* Bigger balloons */
+      height: 90px;
       border-radius: 50% 50% 45% 55%;
       animation: floatUp 10s infinite;
-      opacity: 0.7;
+      opacity: 0.75;
     }
     .balloon::before {
       content: "";
@@ -117,7 +117,7 @@
       bottom: -20px;
       left: 50%;
       width: 2px;
-      height: 30px;
+      height: 35px;
       background: white;
       transform: translateX(-50%);
     }
@@ -129,8 +129,8 @@
     /* Confetti */
     .confetti {
       position: fixed;
-      width: 10px;
-      height: 10px;
+      width: 12px;
+      height: 12px;
       background: red;
       top: -10px;
       animation: fall linear forwards;
@@ -240,4 +240,4 @@ Praying you a life filled with the light of Christ
     window.onload = launchConfetti;
   </script>
 </body>
-</html>
+  </html>
